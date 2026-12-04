@@ -39,10 +39,6 @@
 ### 📊 stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=suryaj13&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true" alt="github stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=suryaj13&layout=compact&theme=github_dark&hide_border=true&langs_count=6" alt="top languages" />
-</p>
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=suryaj13&theme=github-dark-blue&hide_border=true" alt="streak" />
 </p>
 
