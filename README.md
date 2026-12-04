@@ -21,11 +21,11 @@
 
 ### 🚧 building in public
 
-| repo | what it is | headline number |
-|---|---|---|
-| [**nano-infer**](https://github.com/suryaj13/nano-infer) | LLM inference engine from scratch: paged KV cache, continuous batching, CUDA kernels next | **2.69x** fewer forward passes vs static batching |
-| [**rag-eval-engine**](https://github.com/suryaj13/rag-eval-engine) | RAG with recall@k / MRR / nDCG evals built in + an MCP server | baseline MRR **0.917** (sample set) |
-| [**poker-hand-reviewer**](https://github.com/suryaj13/poker-hand-reviewer) | LangGraph multi-agent coach with a judge that rejects bad answers | every failure path tested |
+<a href="https://github.com/suryaj13/nano-infer"><img src="https://raw.githubusercontent.com/suryaj13/nano-infer/main/assets/banner.png" alt="nano-infer: 2.69x fewer forward passes than static batching"></a>
+
+<a href="https://github.com/suryaj13/rag-eval-engine"><img src="https://raw.githubusercontent.com/suryaj13/rag-eval-engine/main/assets/banner.png" alt="rag-eval-engine: 91% recall@5 on SQuAD"></a>
+
+<a href="https://github.com/suryaj13/poker-hand-reviewer"><img src="https://raw.githubusercontent.com/suryaj13/poker-hand-reviewer/main/assets/banner.png" alt="poker-hand-reviewer: LangGraph multi-agent coach"></a>
 
 ### 🛠️ languages & tools
 
