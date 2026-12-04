@@ -22,10 +22,13 @@
 ### 🚧 building in public
 
 <a href="https://github.com/suryaj13/nano-infer"><img src="https://raw.githubusercontent.com/suryaj13/nano-infer/main/assets/banner.png" alt="nano-infer: 2.69x fewer forward passes than static batching"></a>
+<p align="center"><a href="https://suryaj13.github.io/nano-infer/"><b>▶ try it live</b>: watch the scheduler serve 500 requests</a></p>
 
 <a href="https://github.com/suryaj13/rag-eval-engine"><img src="https://raw.githubusercontent.com/suryaj13/rag-eval-engine/main/assets/banner.png" alt="rag-eval-engine: 91% recall@5 on SQuAD"></a>
+<p align="center"><a href="https://suryaj13.github.io/rag-eval-engine/"><b>▶ try it live</b>: search with BM25 vs dense vs hybrid</a></p>
 
 <a href="https://github.com/suryaj13/poker-hand-reviewer"><img src="https://raw.githubusercontent.com/suryaj13/poker-hand-reviewer/main/assets/banner.png" alt="poker-hand-reviewer: LangGraph multi-agent coach"></a>
+<p align="center"><a href="https://suryaj13.github.io/poker-hand-reviewer/"><b>▶ try it live</b>: paste a hand, watch the agents work</a></p>
 
 ### 🛠️ languages & tools
 
