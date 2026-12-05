@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.jpg" alt="surya jagarlamudi: i build ML systems and game-solving engines" width="100%" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1200&color=7EE2B8&center=true&vCenter=true&width=700&lines=hey%2C+i'm+surya+%F0%9F%91%8B;i+build+ML+systems+%2B+game-solving+engines;LLM+inference+%C2%B7+RAG+%2B+evals+%C2%B7+agents;CFR+solvers+%C2%B7+game+theory+%C2%B7+poker+AI;live+demos%2C+numbers+attached" alt="hey, i'm surya: i build ML systems and game-solving engines" />
 </p>
 
 <p align="center">
