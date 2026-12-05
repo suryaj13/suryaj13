@@ -21,6 +21,12 @@
 
 ### 🚧 building in public
 
+<a href="https://github.com/suryaj13/nano-solver"><img src="https://raw.githubusercontent.com/suryaj13/nano-solver/main/assets/banner.png" alt="nano-solver: watch a computer solve poker"></a>
+<p align="center"><a href="https://suryaj13.github.io/nano-solver/"><b>▶ try it live</b>: type a river spot, watch 1,000+ hands find equilibrium</a></p>
+
+<a href="https://github.com/suryaj13/nano-fish"><img src="https://raw.githubusercontent.com/suryaj13/nano-fish/main/assets/banner.png" alt="nano-fish: a tiny chess engine you can watch think"></a>
+<p align="center"><a href="https://suryaj13.github.io/nano-fish/"><b>▶ try it live</b>: play it, see the game tree alpha-beta skips</a></p>
+
 <a href="https://github.com/suryaj13/nano-infer"><img src="https://raw.githubusercontent.com/suryaj13/nano-infer/main/assets/banner.png" alt="nano-infer: 2.69x fewer forward passes than static batching"></a>
 <p align="center"><a href="https://suryaj13.github.io/nano-infer/"><b>▶ try it live</b>: watch the scheduler serve 500 requests</a></p>
 
