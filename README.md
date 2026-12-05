@@ -21,6 +21,9 @@
 
 ### 🚧 building in public
 
+<a href="https://github.com/suryaj13/GTOxploit.AI"><img src="https://raw.githubusercontent.com/suryaj13/GTOxploit.AI/main/assets/banner.png" alt="GTOxploit: how you play, and how to beat everyone else"></a>
+<p align="center"><a href="https://suryaj13.github.io/GTOxploit.AI/"><b>▶ try it live</b>: play 100 hands, get your leaks, node-lock the solver</a></p>
+
 <a href="https://github.com/suryaj13/nano-solver"><img src="https://raw.githubusercontent.com/suryaj13/nano-solver/main/assets/banner.png" alt="nano-solver: watch a computer solve poker"></a>
 <p align="center"><a href="https://suryaj13.github.io/nano-solver/"><b>▶ try it live</b>: type a river spot, watch 1,000+ hands find equilibrium</a></p>
 
