@@ -64,7 +64,7 @@ Watch a computer solve poker. A range-vs-range CFR river solver in your browser:
 <td width="50%" valign="top">
 <a href="https://suryaj13.github.io/nano-infer/sim.html"><img src="assets/nano-infer.png" alt="nano-infer" width="100%" /></a>
 <h3>nano-infer</h3>
-An LLM inference engine from scratch: paged KV cache, a continuous-batching scheduler with preemption, and a PyTorch runner serving a GPT I trained. <b>4,023 vs 1,792 tok/s</b> over static batching, with identical outputs.
+An LLM inference engine from scratch: paged KV cache, a continuous-batching scheduler with preemption, and a PyTorch runner serving a GPT I trained. <b>4,023 vs 1,792 tok/s</b> over static batching, with identical outputs. The demo races both schedulers on the real model in your tab.
 <br/><br/>
 <code>PyTorch</code> <code>paged attention</code> <code>scheduling</code>
 <br/><br/>
@@ -84,7 +84,7 @@ A tiny chess engine you can watch think. Alpha-beta with move ordering, a transp
 <td width="50%" valign="top">
 <a href="https://suryaj13.github.io/rag-eval-engine/"><img src="assets/rag-eval-engine.png" alt="rag-eval-engine" width="100%" /></a>
 <h3>rag-eval-engine</h3>
-RAG with retrieval evals built in (recall@k, MRR, nDCG) and an MCP server. On 1,000 SQuAD questions BM25 hits <b>0.91 recall@5 vs 0.50</b> for dense, and hybrid fusion is tuned on a held-out dev split.
+RAG with retrieval evals built in (recall@k, MRR, nDCG) and an MCP server. On 1,000 SQuAD questions BM25 hits <b>0.91 recall@5 vs 0.50</b> for dense, and hybrid fusion is tuned on a held-out dev split. Ask a question and see where each retriever ranks the labelled answer.
 <br/><br/>
 <code>BM25</code> <code>dense retrieval</code> <code>RRF</code> <code>MCP</code>
 <br/><br/>
@@ -93,7 +93,7 @@ RAG with retrieval evals built in (recall@k, MRR, nDCG) and an MCP server. On 1,
 <td width="50%" valign="top">
 <a href="https://suryaj13.github.io/poker-hand-reviewer/"><img src="assets/poker-hand-reviewer.png" alt="poker-hand-reviewer" width="100%" /></a>
 <h3>poker-hand-reviewer</h3>
-A LangGraph multi-agent poker coach that doesn't trust itself: a planner, parallel street reviewers grounded in a real equity engine, and an LLM judge with bounded retries. Every failure path is tested without an API key.
+A LangGraph multi-agent poker coach that doesn't trust itself: a planner, parallel street reviewers grounded in a real equity engine, and an LLM judge with bounded retries. Every failure path is tested without an API key. Ships with a 200-spot bluff-catching benchmark graded against max-exploit's exact ranges, and runs on any provider, free ones included.
 <br/><br/>
 <code>LangGraph</code> <code>LLM-as-judge</code> <code>equity engine</code>
 <br/><br/>
