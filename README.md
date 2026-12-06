@@ -2,9 +2,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1200&color=7EE2B8&center=true&vCenter=true&width=700&lines=hey%2C+i'm+surya+%F0%9F%91%8B;i+build+ML+systems+%2B+game-solving+engines;LLM+inference+%C2%B7+RAG+%2B+evals+%C2%B7+agents;CFR+solvers+%C2%B7+game+theory+%C2%B7+poker+AI;live+demos%2C+numbers+attached" alt="hey, i'm surya: i build ML systems and game-solving engines" />
 </p>
 
-<a href="https://suryaj13.github.io/nano-solver/tree.html"><img src="assets/tree-strip.jpg" alt="poker's game tree, drawn by nano-solver: 3.38 million decision nodes from the flop" width="100%" /></a>
-<p align="center"><sub>poker's game tree from the flop, heads-up, two bet sizes: <b>3.38 million</b> decisions. <a href="https://suryaj13.github.io/nano-solver/tree.html">watch it branch →</a></sub></p>
-
 <p align="center">
   <a href="https://www.linkedin.com/in/surya-jagarlamudi-549a62335"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:tosuryaj@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
