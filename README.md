@@ -35,8 +35,10 @@ ML researcher @ <b>AIEA Lab</b> (UCSC)
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://suryaj13.github.io/max-exploit/"><img src="assets/gtoxploit.png" alt="GTOxploit" width="100%" /></a>
-<h3>GTOxploit</h3>
+<a href="https://suryaj13.github.io/max-exploit/"><img src="assets/max-exploit.png" alt="max-exploit" width="100%" /></a>
+<h3>max-exploit</h3>
+<b>my cornerstone project.</b> it's where most of what i've been building meets: the CFR solver from nano-solver, exact range reading, opponent modelling and node locking.
+<br/><br/>
 Play 100–500 hands against five player types and get your strategy derived, your leaks ranked in bb/100, and every decision graded against the opponent's <b>exact</b> range (Bayes on their strategy). Then node-lock a CFR solver on anyone, you included, to find the max-exploit line.
 <br/><br/>
 <code>CFR</code> <code>node locking</code> <code>Bayesian range reading</code> <code>Web Workers</code>
@@ -106,7 +108,7 @@ A LangGraph multi-agent poker coach that doesn't trust itself: a planner, parall
 ## ✦ what i want to work on next
 
 - **Multiway poker.** Two-player zero-sum games have a clean answer: play the equilibrium and you can't lose on average. With three players that guarantee is gone, and CFR loses its theoretical footing. Yet CFR-based agents still win in practice. I want to understand why, and what "solving" a 3-way spot should even mean.
-- **Learning a strategy from as few hands as possible.** GTOxploit reads ranges exactly because its bots are known strategies. Real opponents aren't. How many hands do you need before you can exploit someone safely? I want to find out how fast an opponent model can be learned, and how much to trust it.
+- **Learning a strategy from as few hands as possible.** max-exploit reads ranges exactly because its bots are known strategies. Real opponents aren't. How many hands do you need before you can exploit someone safely? I want to find out how fast an opponent model can be learned, and how much to trust it.
 
 If either of these is interesting to you, I'd love to talk: **tosuryaj@gmail.com**
 
