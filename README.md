@@ -29,19 +29,40 @@ ML researcher @ <b>AIEA Lab</b> (UCSC)
 
 ## ✦ featured
 
+<p align="center">
+  <a href="https://suryaj13.github.io/max-exploit/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/exploit-wizard-logo-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/exploit-wizard-logo-light.svg" />
+      <img src="assets/exploit-wizard-logo-light.svg" alt="Exploit Wizard" width="280" />
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <b>my cornerstone project:</b> a free poker trainer and solver that runs in your browser, on your own CPU.<br/>
+  <a href="https://suryaj13.github.io/max-exploit/"><b>▶ live demo</b></a> · <a href="https://github.com/suryaj13/max-exploit">code</a>
+</p>
+
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://suryaj13.github.io/max-exploit/"><img src="assets/max-exploit.png" alt="max-exploit" width="100%" /></a>
-<h3>max-exploit</h3>
-<b>my cornerstone project.</b> it's where most of what i've been building meets: the CFR solver from nano-solver, exact range reading, opponent modelling and node locking.
-<br/><br/>
-Play 100–500 hands against five player types and get your strategy derived, your leaks ranked in bb/100, and every decision graded against the opponent's <b>exact</b> range (Bayes on their strategy). Then node-lock a CFR solver on anyone, you included, to find the max-exploit line.
-<br/><br/>
-<code>CFR</code> <code>node locking</code> <code>Bayesian range reading</code> <code>Web Workers</code>
-<br/><br/>
-<a href="https://suryaj13.github.io/max-exploit/"><b>▶ live demo</b></a> · <a href="https://github.com/suryaj13/max-exploit">code</a>
+<a href="https://suryaj13.github.io/max-exploit/"><img src="assets/exploit-wizard-play.png" alt="Exploit Wizard: a nine-handed table with every decision graded" width="100%" /></a>
+<b>play and get graded.</b> Sit at a table of 2 to 9 seats at any stack depth. Every decision is graded against the opponent's <b>exact</b> range (Bayes on their strategy), and your leaks are ranked in bb/100 by seat, stack and pot type.
 </td>
+<td width="50%" valign="top">
+<a href="https://suryaj13.github.io/max-exploit/"><img src="assets/exploit-wizard-solver.png" alt="Exploit Wizard: the Solver tab on a river spot" width="100%" /></a>
+<b>solve and exploit.</b> Flops, turns and rivers solve in the tab. Then node-lock any opponent, you included, and flip between GTO and the max-exploit line. Flops and turns run on the open-source <a href="https://github.com/b-inary/postflop-solver">postflop-solver</a> engine compiled to WebAssembly.
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <code>CFR</code> <code>node locking</code> <code>Bayesian range reading</code> <code>WebAssembly</code> <code>Web Workers</code>
+</p>
+
+<table>
+<tr>
 <td width="50%" valign="top">
 <a href="https://suryaj13.github.io/nano-solver/"><img src="assets/nano-solver.png" alt="nano-solver" width="100%" /></a>
 <h3>nano-solver</h3>
@@ -51,11 +72,17 @@ Watch a computer solve poker. A range-vs-range CFR river solver in your browser:
 <br/><br/>
 <a href="https://suryaj13.github.io/nano-solver/"><b>▶ live demo</b></a> · <a href="https://github.com/suryaj13/nano-solver">code</a>
 </td>
+<td width="50%" valign="top">
+<a href="https://suryaj13.github.io/nano-solver/tree.html"><img src="assets/tree.png" alt="why poker's game tree explodes" width="100%" /></a>
+<h3>why poker's game tree explodes</h3>
+24 decisions on a heads-up river · 3.38 million from the flop · 9 trillion 3-way preflop. Draw it, change the bet sizes, then solve the river and see how little of the tree real play touches.
+<br/><br/>
+<code>game trees</code> <code>visualisation</code>
+<br/><br/>
+<a href="https://suryaj13.github.io/nano-solver/tree.html"><b>▶ open</b></a>
+</td>
 </tr>
 </table>
-
-<a href="https://suryaj13.github.io/nano-solver/tree.html"><img src="assets/tree.png" alt="why poker's game tree explodes" width="100%" /></a>
-<p align="center"><b>why poker's game tree explodes</b>: 24 decisions on a heads-up river · 3.38 million from the flop · 9 trillion 3-way preflop.<br/>Draw it, change the bet sizes, then solve the river and see how little of the tree real play touches. <a href="https://suryaj13.github.io/nano-solver/tree.html"><b>▶ open</b></a></p>
 
 ## ✦ more projects
 
@@ -93,7 +120,7 @@ RAG with retrieval evals built in (recall@k, MRR, nDCG) and an MCP server. On 1,
 <td width="50%" valign="top">
 <a href="https://suryaj13.github.io/poker-hand-reviewer/"><img src="assets/poker-hand-reviewer.png" alt="poker-hand-reviewer" width="100%" /></a>
 <h3>poker-hand-reviewer</h3>
-A LangGraph multi-agent poker coach that doesn't trust itself: a planner, parallel street reviewers grounded in a real equity engine, and an LLM judge with bounded retries. Every failure path is tested without an API key. Ships with a 200-spot bluff-catching benchmark graded against max-exploit's exact ranges, and runs on any provider, free ones included.
+A LangGraph multi-agent poker coach that doesn't trust itself: a planner, parallel street reviewers grounded in a real equity engine, and an LLM judge with bounded retries. Every failure path is tested without an API key. Ships with a 200-spot bluff-catching benchmark graded against Exploit Wizard's exact ranges, and runs on any provider, free ones included.
 <br/><br/>
 <code>LangGraph</code> <code>LLM-as-judge</code> <code>equity engine</code>
 <br/><br/>
@@ -105,7 +132,7 @@ A LangGraph multi-agent poker coach that doesn't trust itself: a planner, parall
 ## ✦ what i want to work on next
 
 - **Multiway poker.** Two-player zero-sum games have a clean answer: play the equilibrium and you can't lose on average. With three players that guarantee is gone, and CFR loses its theoretical footing. Yet CFR-based agents still win in practice. I want to understand why, and what "solving" a 3-way spot should even mean.
-- **Learning a strategy from as few hands as possible.** max-exploit reads ranges exactly because its bots are known strategies. Real opponents aren't. How many hands do you need before you can exploit someone safely? I want to find out how fast an opponent model can be learned, and how much to trust it.
+- **Learning a strategy from as few hands as possible.** Exploit Wizard reads ranges exactly because its bots are known strategies. Real opponents aren't. How many hands do you need before you can exploit someone safely? I want to find out how fast an opponent model can be learned, and how much to trust it.
 
 If either of these is interesting to you, I'd love to talk: **tosuryaj@gmail.com**
 
