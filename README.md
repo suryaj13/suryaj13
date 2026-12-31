@@ -84,6 +84,31 @@ Watch a computer solve poker. A range-vs-range CFR river solver in your browser:
 </tr>
 </table>
 
+## ✦ building now
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://suryaj13.github.io/sidegame-solver/#ask"><img src="assets/sidegame-solver.png" alt="sidegame-solver: hit or stand, answered for the exact cards you can see" width="100%" /></a>
+<h3>sidegame-solver</h3>
+A solver for the side games my home game actually plays: PLO4 bomb pots and a PLO / blackjack split pot, 2 to 6 players. The C++ solver is compiled to WebAssembly and runs in your tab on every core. Stored spots answer from a 90-entry reference library; a flop that isn't stored gets solved and checked in the page (<b>23 s vs 19.8 s native</b> on the same 2 cores). It goes into Exploit Wizard once it's good enough.
+<br/><br/>
+<code>MCCFR</code> <code>multiway</code> <code>C++</code> <code>WebAssembly threads</code>
+<br/><br/>
+<a href="https://suryaj13.github.io/sidegame-solver/"><b>▶ live demo</b></a> · <a href="https://github.com/suryaj13/sidegame-solver">code</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://suryaj13.github.io/cardwatch/"><img src="assets/cardwatch.png" alt="cardwatch: a screener of trading cards graded A to F" width="100%" /></a>
+<h3>cardwatch</h3>
+Is this card's price real, and is it worth holding? One pipeline for One Piece, Magic, Pokémon and sports cards: a clean price that a handful of sales can't move, a score out of 100 built from <b>33 components</b> you can inspect, spikes labelled manufactured or organic, and a walk-forward track record of what the scores got right. It grades your own collection in the browser. The demo runs on a simulated market.
+<br/><br/>
+<code>pandas</code> <code>walk-forward backtest</code> <code>FastAPI</code>
+<br/><br/>
+<a href="https://suryaj13.github.io/cardwatch/"><b>▶ live demo</b></a> · <a href="https://github.com/suryaj13/cardwatch">code</a>
+</td>
+</tr>
+</table>
+
 ## ✦ more projects
 
 <table>
