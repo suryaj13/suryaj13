@@ -22,7 +22,7 @@ ML researcher @ <b>AIEA Lab</b> (UCSC)
 <td width="33%" valign="top">
 <b>🏆 won</b><br/>
 1st place + people's choice, <b>Google × Qualcomm</b> hackathon (450+ applicants)<br/>
-<b>🎓</b> computer engineering @ <b>UC Santa Cruz</b>, BS/MS · 3.87
+<b>🎓</b> computer engineering @ <b>UC Santa Cruz</b>, BS/MS · 3.53
 </td>
 </tr>
 </table>
