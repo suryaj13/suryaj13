@@ -98,13 +98,13 @@ A solver for the side games my home game actually plays: PLO4 bomb pots and a PL
 <a href="https://suryaj13.github.io/sidegame-solver/"><b>▶ live demo</b></a> · <a href="https://github.com/suryaj13/sidegame-solver">code</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://suryaj13.github.io/cardwatch/"><img src="assets/cardwatch.png" alt="cardwatch: a screener of trading cards graded A to F" width="100%" /></a>
-<h3>cardwatch</h3>
-Is this card's price real, and is it worth holding? One pipeline for One Piece, Magic, Pokémon and sports cards: a clean price that a handful of sales can't move, a score out of 100 built from <b>33 components</b> you can inspect, spikes labelled manufactured or organic, and a walk-forward track record of what the scores got right. It grades your own collection in the browser. The demo runs on a simulated market.
+<a href="https://suryaj13.github.io/cardquant/"><img src="assets/cardquant.png" alt="cardquant: real One Piece cards with their pictures, graded A to F" width="100%" /></a>
+<h3>cardquant</h3>
+Is this card's price real, and is it worth holding? About <b>3,800 real</b> One Piece, Magic and Pokémon singles and sealed products, with pictures, repriced every day. Each gets a clean price that a handful of sales can't move, a score out of 100 built from <b>33 components</b> you can inspect, and a pump score. It follows <b>22 YouTube channels</b> and backtests what they name against each game's market, and it grades your own collection in the browser.
 <br/><br/>
-<code>pandas</code> <code>walk-forward backtest</code> <code>FastAPI</code>
+<code>pandas</code> <code>walk-forward backtest</code> <code>sentiment</code> <code>FastAPI</code>
 <br/><br/>
-<a href="https://suryaj13.github.io/cardwatch/"><b>▶ live demo</b></a> · <a href="https://github.com/suryaj13/cardwatch">code</a>
+<a href="https://suryaj13.github.io/cardquant/"><b>▶ live demo</b></a> · <a href="https://github.com/suryaj13/cardquant">code</a>
 </td>
 </tr>
 </table>
