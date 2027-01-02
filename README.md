@@ -1,11 +1,15 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1200&color=7EE2B8&center=true&vCenter=true&width=700&lines=hey%2C+i'm+surya+%F0%9F%91%8B;i+build+ML+systems+%2B+game-solving+engines;LLM+inference+%C2%B7+RAG+%2B+evals+%C2%B7+agents;CFR+solvers+%C2%B7+game+theory+%C2%B7+poker+AI;live+demos%2C+numbers+attached" alt="hey, i'm surya: i build ML systems and game-solving engines" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg" />
+    <img src="assets/hero-light.svg" alt="surya jagarlamudi: i build ML systems and game-solving engines" width="100%" />
+  </picture>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/surya-jagarlamudi-549a62335"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:tosuryaj@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/suryaj13?tab=repositories"><img src="https://img.shields.io/badge/All_projects-161b22?style=for-the-badge&logo=github&logoColor=white" alt="Projects" /></a>
+  <a href="https://www.linkedin.com/in/surya-jagarlamudi-549a62335"><b>linkedin</b></a> &nbsp;·&nbsp;
+  <a href="mailto:tosuryaj@gmail.com"><b>tosuryaj@gmail.com</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/suryaj13?tab=repositories"><b>all projects</b></a>
 </p>
 
 <table>
@@ -61,6 +65,26 @@ ML researcher @ <b>AIEA Lab</b> (UCSC)
   <code>CFR</code> <code>node locking</code> <code>Bayesian range reading</code> <code>WebAssembly</code> <code>Web Workers</code>
 </p>
 
+<br/>
+
+<table>
+<tr>
+<td width="58%" valign="top">
+<a href="https://suryaj13.github.io/cardquant/"><img src="assets/cardquant.png" alt="cardquant: real One Piece cards with their pictures, graded A to F" width="100%" /></a>
+</td>
+<td width="42%" valign="top">
+<h3>cardquant</h3>
+Is this card's price real, and is it worth holding? About <b>3,800 real</b> One Piece, Magic and Pokémon singles and sealed products, with pictures, repriced every day. Each gets a clean price that a handful of sales can't move, a score out of 100 built from <b>33 components</b> you can inspect, and a pump score. It follows <b>22 YouTube channels</b> and backtests what they name against each game's market, and it grades your own collection in the browser.
+<br/><br/>
+<code>pandas</code> <code>walk-forward backtest</code> <code>sentiment</code> <code>FastAPI</code>
+<br/><br/>
+<a href="https://suryaj13.github.io/cardquant/"><b>▶ live demo</b></a> · <a href="https://github.com/suryaj13/cardquant">code</a>
+</td>
+</tr>
+</table>
+
+## ✦ solvers and game engines
+
 <table>
 <tr>
 <td width="50%" valign="top">
@@ -82,11 +106,6 @@ Watch a computer solve poker. A range-vs-range CFR river solver in your browser:
 <a href="https://suryaj13.github.io/nano-solver/tree.html"><b>▶ open</b></a>
 </td>
 </tr>
-</table>
-
-## ✦ building now
-
-<table>
 <tr>
 <td width="50%" valign="top">
 <a href="https://suryaj13.github.io/sidegame-solver/#ask"><img src="assets/sidegame-solver.png" alt="sidegame-solver: hit or stand, answered for the exact cards you can see" width="100%" /></a>
@@ -98,18 +117,18 @@ A solver for the side games my home game actually plays: PLO4 bomb pots and a PL
 <a href="https://suryaj13.github.io/sidegame-solver/"><b>▶ live demo</b></a> · <a href="https://github.com/suryaj13/sidegame-solver">code</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://suryaj13.github.io/cardquant/"><img src="assets/cardquant.png" alt="cardquant: real One Piece cards with their pictures, graded A to F" width="100%" /></a>
-<h3>cardquant</h3>
-Is this card's price real, and is it worth holding? About <b>3,800 real</b> One Piece, Magic and Pokémon singles and sealed products, with pictures, repriced every day. Each gets a clean price that a handful of sales can't move, a score out of 100 built from <b>33 components</b> you can inspect, and a pump score. It follows <b>22 YouTube channels</b> and backtests what they name against each game's market, and it grades your own collection in the browser.
+<a href="https://suryaj13.github.io/nano-fish/"><img src="assets/nano-fish.png" alt="nano-fish" width="100%" /></a>
+<h3>nano-fish</h3>
+A tiny chess engine you can watch think. Alpha-beta with move ordering, a transposition table, quiescence and null-move pruning, perft-verified. It searches <b>1,100× fewer positions</b> than minimax for the same move, and a sunburst shows exactly what it skipped.
 <br/><br/>
-<code>pandas</code> <code>walk-forward backtest</code> <code>sentiment</code> <code>FastAPI</code>
+<code>alpha-beta</code> <code>Zobrist hashing</code> <code>perft</code>
 <br/><br/>
-<a href="https://suryaj13.github.io/cardquant/"><b>▶ live demo</b></a> · <a href="https://github.com/suryaj13/cardquant">code</a>
+<a href="https://suryaj13.github.io/nano-fish/"><b>▶ live demo</b></a> · <a href="https://github.com/suryaj13/nano-fish">code</a>
 </td>
 </tr>
 </table>
 
-## ✦ more projects
+## ✦ ML systems
 
 <table>
 <tr>
@@ -123,17 +142,6 @@ An LLM inference engine from scratch: paged KV cache, a continuous-batching sche
 <a href="https://suryaj13.github.io/nano-infer/"><b>▶ live demo</b></a> · <a href="https://github.com/suryaj13/nano-infer">code</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://suryaj13.github.io/nano-fish/"><img src="assets/nano-fish.png" alt="nano-fish" width="100%" /></a>
-<h3>nano-fish</h3>
-A tiny chess engine you can watch think. Alpha-beta with move ordering, a transposition table, quiescence and null-move pruning, perft-verified. It searches <b>1,100× fewer positions</b> than minimax for the same move, and a sunburst shows exactly what it skipped.
-<br/><br/>
-<code>alpha-beta</code> <code>Zobrist hashing</code> <code>perft</code>
-<br/><br/>
-<a href="https://suryaj13.github.io/nano-fish/"><b>▶ live demo</b></a> · <a href="https://github.com/suryaj13/nano-fish">code</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://suryaj13.github.io/rag-eval-engine/"><img src="assets/rag-eval-engine.png" alt="rag-eval-engine" width="100%" /></a>
 <h3>rag-eval-engine</h3>
 RAG with retrieval evals built in (recall@k, MRR, nDCG) and an MCP server. On 1,000 SQuAD questions BM25 hits <b>0.91 recall@5 vs 0.50</b> for dense, and hybrid fusion is tuned on a held-out dev split. Ask a question and see where each retriever ranks the labelled answer.
@@ -142,6 +150,8 @@ RAG with retrieval evals built in (recall@k, MRR, nDCG) and an MCP server. On 1,
 <br/><br/>
 <a href="https://suryaj13.github.io/rag-eval-engine/"><b>▶ live demo</b></a> · <a href="https://github.com/suryaj13/rag-eval-engine">code</a>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://suryaj13.github.io/poker-hand-reviewer/"><img src="assets/poker-hand-reviewer.png" alt="poker-hand-reviewer" width="100%" /></a>
 <h3>poker-hand-reviewer</h3>
@@ -164,15 +174,6 @@ If either of these is interesting to you, I'd love to talk: **tosuryaj@gmail.com
 ## ✦ toolbox
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,cpp,c,ts,js,fastapi,nextjs,postgres,docker,kubernetes,gcp,linux,git&theme=dark&perline=14" alt="tools" />
-</p>
-<p align="center">
-  <code>cuda</code> · <code>langgraph</code> · <code>mcp</code> · <code>pgvector</code> · <code>neo4j</code> · <code>opencv</code> · <code>yolov11</code> · <code>tensorrt</code>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/suryaj13/suryaj13/output/github-snake-dark.svg" />
-    <img alt="contribution snake" src="https://raw.githubusercontent.com/suryaj13/suryaj13/output/github-snake.svg" />
-  </picture>
+  <code>python</code> <code>pytorch</code> <code>c++</code> <code>c</code> <code>typescript</code> <code>fastapi</code> <code>postgres</code> <code>docker</code> <code>kubernetes</code> <code>gcp</code><br/>
+  <code>cuda</code> <code>langgraph</code> <code>mcp</code> <code>pgvector</code> <code>neo4j</code> <code>opencv</code> <code>yolov11</code> <code>tensorrt</code> <code>webassembly</code>
 </p>
